@@ -1,5 +1,3 @@
-# NLP Sentiment Extraction
-
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
 Teaser
 
