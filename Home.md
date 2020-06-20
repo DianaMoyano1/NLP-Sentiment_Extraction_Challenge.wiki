@@ -1,10 +1,8 @@
-
-<h2>HTML Table</h2>
-
 <table>
   <tr>
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
   </tr>
+Teaser --> User journey with tweets, product reviews, customer service
   <tr>
   </tr>
   <tr>
