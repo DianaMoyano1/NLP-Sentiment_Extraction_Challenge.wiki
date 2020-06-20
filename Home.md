@@ -8,8 +8,8 @@ Teaser --> User journey with tweets, product reviews, customer service
 3. Text extraction, question answering and sentiment extraction (transfer learning)
 4. Tutorial
 5. Advanced Techniques
-**Link to Tensorflow approach:**\n
-https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb\n
+<p>**Link to Tensorflow approach:</p>
+<p>https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb</p>
 
 
 6. Key Insights
