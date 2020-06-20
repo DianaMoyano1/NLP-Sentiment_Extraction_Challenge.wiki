@@ -9,7 +9,7 @@ Teaser --> User journey with tweets, product reviews, customer service
 4. Tutorial
 5. Advanced Techniques
 <br><br><p>**Link to Tensorflow approach:**</p>
-<br><br><p>https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb</p>
+<p>https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb</p>
 
 
 6. Key Insights
