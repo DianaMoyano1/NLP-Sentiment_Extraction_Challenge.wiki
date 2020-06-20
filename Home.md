@@ -8,8 +8,9 @@ Teaser --> User journey with tweets, product reviews, customer service
 2. What are transformers and SimpleTransformers? Why are these important? (brief content)
 3. Text extraction, question answering and sentiment extraction (transfer learning)
 4. Tutorial
-5. Advanced Techniques<br>
-* [Link to Tensorflow approach](https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb)
+5. Advanced Techniques
+* We used huggingface pertained transformer models **(roberta-base-cased)** and added customized question answer head layers using TensorFlow to reach a better question answering result.
+* Please see more details from this notebook [Link to Tensorflow approach](https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb)
 * **Key difference:**
 > * TensorFlow approach can support more customized functions including customizing loss function, question answering structures, the number of inputs, and doing k-fold.
 > * TensorFlow approach can help you understand better how transformers work by creating attention mask, input ids, and padding your train set.
