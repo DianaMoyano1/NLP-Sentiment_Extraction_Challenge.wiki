@@ -9,9 +9,16 @@ This project was completed as part of the "Twitter Sentiment Extraction" Kaggle 
 _Our code is largely based on the simple transformer work done by: xxx here http://google.com_
 
 
-## Sentiment Extraction
+## Umm...so what is Sentiment Extraction again?
 
-Sentiment extraction takes sentiment analysis to the next level, by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
+Sentiment **extraction** takes sentiment **analysis** to the next level.  In legacy NLP tasks it was enough to predict the emotion of a certain tweet, for example:
+
+| Tweet        | Predicted Sentiment    | 
+| ------------- |:-------------:|
+| col 3 is      | right-aligned | 
+
+
+However sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
