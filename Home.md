@@ -45,10 +45,5 @@ Transformers for machine learning are a relatively new and advanced AI technique
 
 The next section will go into detail on this.
 
-### Topics to be completed in the future:
-
-6. Key Insights
-7. Lessons Learned and Best Practices
-8. Resources
 
 
