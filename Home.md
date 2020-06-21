@@ -39,9 +39,9 @@ NLP is an exciting area of artificial intelligence and machine learning.  There 
 - Similarity
 - Etc..
 
-However, for the purpose of sentiment extraction **transformers** are the only way (that we know of) to extract the text related to the sentiment in these Tweets.  
+However, for the purpose of sentiment extraction, **transformers** are the only way (that we know of) to extract the text related to the sentiment in these Tweets.  
 
-Transformers for machine learning are a relatively new and advanced AI technique for NLP tasks.  Transformers are a deep learning technique, i.e. an advanced neural network architecture that is suited for identifying meaningful relationships in unstructured data (such as text).
+Transformers for machine learning is a relatively new and advanced AI technique for NLP tasks.  Transformers are a deep learning technique, i.e. an advanced neural network architecture that is suited for identifying meaningful relationships in unstructured data (such as text).
 
 Section 2 will go into more detail on this.
 
