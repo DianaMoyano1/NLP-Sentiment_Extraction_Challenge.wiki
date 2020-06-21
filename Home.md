@@ -2,11 +2,12 @@
 ## Introduction
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
 
-This project was completed as part of the "Twitter Sentiment Extraction" Kaggle competition in June 2020 (https://www.kaggle.com/c/tweet-sentiment-extraction).  This project involved extracting emotions from Tweets.  Our team submitted this git hub project to Kaggle, we scored in top 1000 :)
+This project was completed as part of the "Twitter Sentiment Extraction" Kaggle competition in June 2020 (https://www.kaggle.com/c/tweet-sentiment-extraction).  This project involved extracting the text related to emotions found in Tweets.  Our team submitted this git hub project to Kaggle, we scored in top 1000 :)
 
 **We hope that this project will help you get a jump start on sentiment extraction!**
 
 _Our code is largely based on the simple transformer work done by: xxx here http://google.com_
+
 
 ## Sentiment Extraction
 
