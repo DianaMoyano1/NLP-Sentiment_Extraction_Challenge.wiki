@@ -20,9 +20,13 @@ Sentiment **extraction** takes sentiment **analysis** to the next level.  In leg
 
 However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
 
+<center>
+
 | Tweet        | Predicted Sentiment    | Exttracted Sentiment  |
 | ------------- |:-------------:|------------- |
 | I love work on AI projects!      | Love | 
+
+</center>
 
 Emotion extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  This information can be applied to improve product, marketing and customer service to improve your business!
 
