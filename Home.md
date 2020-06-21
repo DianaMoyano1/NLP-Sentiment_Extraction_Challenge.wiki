@@ -15,16 +15,16 @@ Sentiment **extraction** takes sentiment **analysis** to the next level.  In leg
 
 | Tweet        | Predicted Sentiment    | 
 | ------------- |:-------------:|
-| I love work on AI projects!      | Positive | 
+| Shia LaBeouf is my hero!      | Positive | 
 
 
 However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
 
 <center>
 
-| Tweet        | Predicted Sentiment    | Exttracted Sentiment  |
+| Tweet        | Predicted Sentiment    | **Extracted** Text  |
 | ------------- |:-------------:|------------- |
-| I love work on AI projects!      | Love | 
+| Shia LaBeouf is my hero!     | hero! | 
 
 </center>
 
