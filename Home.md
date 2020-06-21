@@ -18,7 +18,7 @@ Sentiment **extraction** takes sentiment **analysis** to the next level.  In leg
 | Shia LaBeouf is my hero!      | Positive | 
 
 
-However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
+However, sentiment **extraction** is a more advanced form of NLP that extracts the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
 
 <center>
 
@@ -28,14 +28,22 @@ However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting
 
 </center>
 
-Sentiment extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  If you have the words the cause positive, negative or neutral sentiment than you can use that data to improve product, marketing and customer service.  
-
-
+Sentiment extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  If you have the words the cause positive, negative, or neutral sentiment than you can use that data to improve your business.  
 
 ## How does playing with Transformers help with NLP?
 
+NLP is an exciting area of artificial intelligence and machine learning.  There are numerous algorithms and models for completing traditional NLP tasks such as: 
+- Information extraction
+- Topic modeling
+- Summarizing
+- Similarity
+- Etc..
 
-- transformers
+However, for the purpose of sentiment extraction **transformers** are the only way (that we know of) to extract the text related to the sentiment in these Tweets.  
+
+Transformers for machine learning are a relatively new and advanced AI technique for NLP tasks.  Transformers are a deep learning technique, i.e. an advanced neural network architecture that is suited for identifying meaningful relationships in unstructured data (such as text).
+
+The next section will go into detail on this.
 
 ### Topics to be completed in the future:
 5. Advanced Techniques
