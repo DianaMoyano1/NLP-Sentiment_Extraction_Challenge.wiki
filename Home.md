@@ -1,13 +1,19 @@
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
 
+### Advanced Natural Language Processing (NLP) using simple transformers
+
+- NLP is important business applications
+- emotion analysis -> emotion extraction
+- transformers
+- social media data
+- provide insights to business
+- this git hub project summarizes our experience, we hope that it will help you get a jump start on sentiment extraction
 Teaser --> User journey with tweets, product reviews, customer service
 
+https://www.kaggle.com/c/tweet-sentiment-extraction
 
-### Structure
-1. Kaggle Challenge --> What was it about?
-2. What are transformers and SimpleTransformers? Why are these important? (brief content)
-3. Text extraction, question answering and sentiment extraction (transfer learning)
-4. Tutorial
+
+### Topics to be completed in the future:
 5. Advanced Techniques
 * We used  Huggingface pertained transformer models **(Roberta-base-cased)** and added customized question-answer head layers using TensorFlow to reach a better question answering result.
 * Please see more details from this notebook [Link to Tensorflow approach](https://github.com/DianaMoyano1/NLP-Sentiment_Extraction_Challenge/blob/master/Landis_Roberta_Tensorflow.ipynb)
