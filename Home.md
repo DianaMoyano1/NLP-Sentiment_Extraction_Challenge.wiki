@@ -24,11 +24,13 @@ However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting
 
 | Tweet        | Predicted Sentiment    | **Extracted** Text  |
 | ------------- |:-------------:|------------- |
-| Shia LaBeouf is my hero!     | hero! | 
+| Shia LaBeouf is my hero!     | Positive | hero! | 
 
 </center>
 
-Emotion extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  This information can be applied to improve product, marketing and customer service to improve your business!
+Sentiment extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  If you have the words the cause positive, negative or neutral sentiment than you can use that data to improve product, marketing and customer service.  
+
+
 
 ## How does playing with Transformers help with NLP?
 
