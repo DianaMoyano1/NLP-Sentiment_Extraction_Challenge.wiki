@@ -9,31 +9,27 @@ This project was completed as part of the "Twitter Sentiment Extraction" Kaggle 
 _Our code is largely based on the simple transformer work done by: xxx here http://google.com_
 
 
-## Umm...so what is Sentiment Extraction again?
+## Umm...so what is "Sentiment Extraction" again?
 
 Sentiment **extraction** takes sentiment **analysis** to the next level.  In legacy NLP tasks it was enough to predict the emotion of a certain tweet, for example:
 
 | Tweet        | Predicted Sentiment    | 
 | ------------- |:-------------:|
-| col 3 is      | right-aligned | 
+| I love work on AI projects!      | Positive | 
 
 
-However sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
+However, sentiment **extraction** takes this NLP to the NEXT LEVEL by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Tweet        | Predicted Sentiment    | Exttracted Sentiment  |
+| ------------- |:-------------:|------------- |
+| I love work on AI projects!      | Love | 
 
-- NLP is important business applications such as th tweets, product reviews, customer service
-- emotion analysis -> emotion extraction
+Emotion extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  This information can be applied to improve product, marketing and customer service to improve your business!
+
+## How does playing with Transformers help with NLP?
+
+
 - transformers
-- social media data
-- provide insights to business
- 
-
-
 
 ### Topics to be completed in the future:
 5. Advanced Techniques
