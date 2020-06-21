@@ -1,21 +1,29 @@
 # Emotion Extraction using simple transformers
-
+## Introduction
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
 
+This project was completed as part of the "Twitter Sentiment Extraction" Kaggle competition in June 2020 (https://www.kaggle.com/c/tweet-sentiment-extraction).  This project involved extracting emotions from Tweets.  Our team submitted this git hub project to Kaggle, we scored in top 1000 :)
 
-This project was completed as part of Kaggle competition in June 2020 (https://www.kaggle.com/c/tweet-sentiment-extraction).  This project involved extracting emotions from Tweets.  Our team submitted this git hub project to kaggle, we scored in 1000 :).  We hope that it will help you get a jump start on sentiment extraction!
+**We hope that this project will help you get a jump start on sentiment extraction!**
 
-Our code is largely based on the simple transformer work done by: xxx here http://google.com
+_Our code is largely based on the simple transformer work done by: xxx here http://google.com_
 
+## Sentiment Extraction
 
-- NLP is important business applications
+Sentiment extraction takes sentiment analysis to the next level, by extracting the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+- NLP is important business applications such as th tweets, product reviews, customer service
 - emotion analysis -> emotion extraction
 - transformers
 - social media data
 - provide insights to business
-- 
-Teaser --> User journey with tweets, product reviews, customer service
-
+ 
 
 
 
