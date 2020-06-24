@@ -18,7 +18,7 @@ Sentiment **extraction** takes sentiment **analysis** to the next level.  In leg
 | Shia LaBeouf is my hero!      | Positive | 
 
 
-However, sentiment **extraction** is a more advanced form of NLP that extracts the words that contribute to that particular sentiment.  For example, see the example below:
+However, sentiment **extraction** is a more advanced form of NLP that extracts the words that contribute to that particular sentiment.  See the example below:
 
 <center>
 
