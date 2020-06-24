@@ -6,7 +6,7 @@ This project was completed as part of the "Twitter Sentiment Extraction" Kaggle 
 
 **We hope that this project will help you get a jump start on sentiment extraction!**
 
-_Our code is largely based on the simple transformer work done by: xxx here http://google.com_
+_Our code is largely based on the simple transformer work done by Jonathan Besomi: https://www.kaggle.com/jonathanbesomi/question-answering-starter-pack_
 
 
 ## Umm...so what is "Sentiment Extraction" again?
@@ -18,7 +18,7 @@ Sentiment **extraction** takes sentiment **analysis** to the next level.  In leg
 | Shia LaBeouf is my hero!      | Positive | 
 
 
-However, sentiment **extraction** is a more advanced form of NLP that extracts the words that contribute to the reason behind a particular sentiment.  For example, see the example below:
+However, sentiment **extraction** is a more advanced form of NLP that extracts the words that contribute to that particular sentiment.  For example, see the example below:
 
 <center>
 
