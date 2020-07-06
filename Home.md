@@ -32,11 +32,11 @@ However, sentiment **extraction** is a more advanced form of NLP that extracts t
 
 Sentiment extraction has important business applications such as identifying additional information from tweets, product reviews, customer service.  If you have the words the cause positive, negative, or neutral sentiment than you can use that data to improve your business.  
 
-* This is a smarter way to understand what is causing customer’s reactions. We are not extracting n-grams or simple words; we are extracting a contextual text that is associated to a sentiment
+* This is a smarter way to understand what is causing customer’s reactions. We are not extracting n-grams or simple words; we are extracting a contextual text that is associated with a sentiment
 
 * Business will be able to better prioritize numerous messages based on the sentiment and its cause
 
-* As opposed to traditional NLP methods, SimpleTransformers can be easily applied without too much pre-processing. Business can focus more on the business value instead of the process to get there (analytical skills still required though).
+* As opposed to traditional NLP methods, SimpleTransformers can be easily applied without too much pre-processing. Businesses can focus more on the business value instead of the process to get there (analytical skills still required though).
 
 ## How does playing with Transformers help with NLP?
 
