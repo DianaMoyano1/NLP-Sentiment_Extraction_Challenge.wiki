@@ -1,5 +1,5 @@
-# Emotion Extraction using simple transformers
-## For ages 18+
+# Sentiment Extraction Using Simple Transformers
+### For ages 18+
 ![SimpleTransformers](https://i.ibb.co/gMyXvKJ/Simple-Transformers.png)
 
 This project was completed as part of the "Twitter Sentiment Extraction" Kaggle competition in June 2020 (https://www.kaggle.com/c/tweet-sentiment-extraction).  This project involved extracting the text related to emotions found in Tweets.  Our team submitted this git hub project to Kaggle, we scored in top 1000 :)
